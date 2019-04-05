@@ -1,0 +1,11 @@
+.DS_Store
+.dart_tool/
+
+.packages
+.pub/
+lib/generated
+build/
+
+.flutter-plugins
+config.bat
+node_modules
